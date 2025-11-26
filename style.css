@@ -1,0 +1,130 @@
+/* General styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #101820;
+  color: #fff;
+}
+
+/* Header */
+header {
+  background-color: #ff4655;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.subtitle {
+  margin-top: 5px;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* Navigation */
+nav {
+  background-color: #1f2933;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+nav a {
+  color: white;
+  padding: 1rem;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: #ff4655;
+  border-radius: 5px;
+}
+
+/* Sections */
+main {
+  padding: 1.5rem;
+}
+
+.section {
+  display: none;
+  margin-top: 30px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  animation: fadeIn 0.5s ease-in;
+}
+
+.section.visible {
+  display: block;
+}
+
+.main-img {
+  width: 100%;
+  max-width: 600px;
+  display: block;
+  margin: 1rem auto;
+  border-radius: 10px;
+}
+
+/* Portfolio Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Contact Box */
+.contact-box {
+  background: #1f2933;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.small-note {
+  margin-top: 10px;
+  opacity: 0.8;
+}
+
+/* Footer */
+footer {
+  background-color: #1f2933;
+  text-align: center;
+  padding: 1rem;
+  font-size: 14px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav { flex-direction: column; }
+  .main-img { width: 90%; }
+}
+
+@media (max-width: 480px) {
+  header h1 { font-size: 1.4rem; }
+  nav a { padding: 0.6rem; font-size: 0.9rem; }
+}
